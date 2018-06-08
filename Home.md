@@ -7,6 +7,6 @@ SEED democratizes AI by offering an open and independent alternative to the mono
 
 ### Sneak Preview
 From day one, Botanic (through Seed Vault Ltd.) will ‘seed’ the SEED Network with free to use IP and work to compensate existing open source CUI communities to do the same in order to grow the platform’s usefulness. 
-[Learn more about the open-sourcing process](https://github.com/SeedVault/flow/wiki/Open-sourcing-CUI-Toolkit-and-IP)
+[Learn more about the open-sourcing process](https://github.com/SeedVault/SEEDtoken-IP/wiki/Open-sourcing-CUI-Toolkit-and-IP)
 
 This repository is just the beginning of a process, in which we will open source more parts of the otherwise proprietary bot framework/CUI toolkit and many other bot and AI components. 
